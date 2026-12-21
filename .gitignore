@@ -1,0 +1,16 @@
+# build outputs
+android/build/
+*.apk
+*.idsig
+
+# signing material — never commit
+*.jks
+*.keystore
+keystore.properties
+
+# local toolchain / temp
+sdk/
+*.zip
+node_modules/
+.DS_Store
+*.log

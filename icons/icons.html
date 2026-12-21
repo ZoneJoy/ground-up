@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head><meta charset="utf-8">
+<style>
+  html,body{margin:0;background:#111418}
+  body{display:flex;flex-wrap:wrap;gap:20px;padding:20px}
+  .tile{width:432px;height:432px;background:#0B0D12;overflow:hidden}
+  svg{display:block}
+</style>
+</head>
+<body>
+
+<!-- A: 柱状 + 地面 + 倒影 -->
+<div class="tile" id="iA">
+  <svg viewBox="0 0 432 432" width="432" height="432">
+    <defs>
+      <linearGradient id="ra" x1="0" y1="302" x2="0" y2="392" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#8b93ff" stop-opacity=".26"/>
+        <stop offset="1" stop-color="#8b93ff" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="rw" x1="0" y1="302" x2="0" y2="392" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#eef1f8" stop-opacity=".26"/>
+        <stop offset="1" stop-color="#eef1f8" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <rect x="118" y="302" width="56" height="70" rx="10" fill="url(#ra)"/>
+    <rect x="194" y="302" width="56" height="70" rx="10" fill="url(#ra)"/>
+    <rect x="270" y="302" width="56" height="70" rx="10" fill="url(#rw)"/>
+    <rect x="112" y="226" width="56" height="76" rx="14" fill="#5f6ae8"/>
+    <rect x="188" y="188" width="56" height="114" rx="14" fill="#8b93ff"/>
+    <rect x="264" y="140" width="56" height="162" rx="14" fill="#eef1f8"/>
+    <rect x="86" y="297" width="260" height="6" rx="3" fill="#e9edf6" fill-opacity=".38"/>
+    <circle cx="292" cy="118" r="11" fill="#3ddc84"/>
+  </svg>
+</div>
+
+<!-- B: 折线 + 地面 + 倒影 -->
+<div class="tile" id="iB">
+  <svg viewBox="0 0 432 432" width="432" height="432">
+    <defs>
+      <linearGradient id="rl" x1="0" y1="302" x2="0" y2="400" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#8b93ff" stop-opacity=".3"/>
+        <stop offset="1" stop-color="#8b93ff" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <polyline points="120,392 190,352 246,368 318,300" fill="none" stroke="url(#rl)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="86" y="297" width="260" height="6" rx="3" fill="#e9edf6" fill-opacity=".38"/>
+    <polyline points="120,286 190,236 246,256 318,150" fill="none" stroke="#8b93ff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="318" cy="150" r="22" fill="#eef1f8"/>
+    <circle cx="318" cy="150" r="9" fill="#0B0D12"/>
+  </svg>
+</div>
+
+<!-- C: SIU + 地面 -->
+<div class="tile" id="iC">
+  <svg viewBox="0 0 432 432" width="432" height="432">
+    <text x="216" y="262" text-anchor="middle" font-family="DejaVu Sans, Noto Sans, sans-serif"
+          font-size="158" font-weight="bold" letter-spacing="-6" fill="#f2f4fa">SIU</text>
+    <rect x="120" y="296" width="192" height="10" rx="5" fill="#8b93ff"/>
+    <rect x="150" y="326" width="132" height="6" rx="3" fill="#ffffff" fill-opacity=".10"/>
+  </svg>
+</div>
+
+<!-- D: S 字标 + 地面 -->
+<div class="tile" id="iD">
+  <svg viewBox="0 0 432 432" width="432" height="432">
+    <text x="216" y="300" text-anchor="middle" font-family="DejaVu Sans, Noto Sans, sans-serif"
+          font-size="260" font-weight="bold" fill="#f2f4fa">S</text>
+    <rect x="126" y="336" width="180" height="8" rx="4" fill="#8b93ff"/>
+    <circle cx="300" cy="150" r="12" fill="#3ddc84"/>
+  </svg>
+</div>
+
+</body>
+</html>
