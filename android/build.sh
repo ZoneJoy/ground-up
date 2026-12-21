@@ -22,7 +22,7 @@ VERSION_NAME="${VERSION_NAME:-1.12.0}"
 
 rm -rf build
 mkdir -p build/classes build/dex build/assets/www
-cp ../web/index.html build/assets/www/index.html
+cp ../docs/index.html build/assets/www/index.html
 
 echo "== javac =="
 javac -source 8 -target 8 -nowarn -encoding UTF-8 \

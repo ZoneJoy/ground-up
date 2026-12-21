@@ -39,7 +39,7 @@
 ## 项目结构
 
 ```
-web/index.html                单文件网页版（也是 APK 里加载的页面）
+docs/index.html                单文件网页版（也是 APK 里加载的页面）
 android/
   src/com/dsh/grades/         MainActivity.java：WebView 外壳 + 原生桥
   AndroidManifest.xml
@@ -49,7 +49,7 @@ icons/                        图标设计源文件、生成脚本和预览图
 screenshots/                  截图
 ```
 
-技术上是「一个 HTML 单页 + 一层很薄的 Android WebView 外壳」：页面放在 `assets/www/index.html`，通过虚拟源 `https://app.local` 提供给 WebView，所以 localStorage / IndexedDB / 文件行为都和浏览器一致。
+技术上是「一个 HTML 单页 + 一层很薄的 Android WebView 外壳」：页面放在 `assets/www/index.html`（构建时从 `docs/index.html` 复制），通过虚拟源 `https://app.local` 提供给 WebView，所以 localStorage / IndexedDB / 文件行为都和浏览器一致。
 
 ## 构建
 
