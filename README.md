@@ -6,6 +6,11 @@
 
 名字来自“从籍籍无名开始，一步一步积累成绩，一步一步往上攀，直到顶峰”的想法——也是对蛋堡那首《Start It Underground》的致敬。
 
+## 下载
+
+- **APK**：[Releases 最新版](https://github.com/ZoneJoy/ground-up/releases/latest)（Android 7.0+）
+- **网页版**：https://zonejoy.github.io/ground-up/
+
 ## 截图
 
 <p align="center">
